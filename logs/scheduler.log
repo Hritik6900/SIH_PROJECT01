@@ -1,0 +1,69 @@
+2025-09-05 16:33:11,739 - scheduler - INFO - Initialized timetable with 5 days and 8 time slots per day
+2025-09-05 16:33:11,739 - scheduler - INFO - Scheduler initialized with data
+2025-09-05 16:33:11,739 - scheduler - INFO - Starting timetable generation
+2025-09-05 16:33:11,740 - scheduler - INFO - Initialized timetable with 5 days and 8 time slots per day
+2025-09-05 16:33:11,740 - scheduler - WARNING - Could not assign CS301 to CSE-2023 due to constraints
+2025-09-05 16:33:11,741 - scheduler - WARNING - Could not assign CS301 to ECE-2023 due to constraints
+2025-09-05 16:33:11,741 - scheduler - WARNING - Could not assign CS301 to ME-2023 due to constraints
+2025-09-05 16:33:11,742 - scheduler - WARNING - Could not assign CS305 to CSE-2023 due to constraints
+2025-09-05 16:33:11,742 - scheduler - WARNING - Could not assign CS306 to CSE-2023 due to constraints
+2025-09-05 16:33:11,742 - scheduler - WARNING - Could not assign CS306 to ECE-2023 due to constraints
+2025-09-05 16:33:11,743 - scheduler - WARNING - Could not assign CS306 to ME-2023 due to constraints
+2025-09-05 16:33:11,743 - scheduler - WARNING - Could not assign EC301 to CSE-2023 due to constraints
+2025-09-05 16:33:11,744 - scheduler - WARNING - Could not assign EC301 to ECE-2023 due to constraints
+2025-09-05 16:33:11,744 - scheduler - WARNING - Could not assign EC301 to ME-2023 due to constraints
+2025-09-05 16:33:11,744 - scheduler - WARNING - Could not assign EC304 to ECE-2023 due to constraints
+2025-09-05 16:33:11,745 - scheduler - WARNING - Could not assign MA301 to CSE-2023 due to constraints
+2025-09-05 16:33:11,745 - scheduler - WARNING - Could not assign MA301 to ECE-2023 due to constraints
+2025-09-05 16:33:11,746 - scheduler - WARNING - Could not assign MA301 to ME-2023 due to constraints
+2025-09-05 16:33:11,746 - scheduler - WARNING - Course ME301 has no assigned faculty, skipping
+2025-09-05 16:33:11,746 - scheduler - WARNING - Course ME304 has no assigned faculty, skipping
+2025-09-05 16:33:11,746 - scheduler - INFO - Timetable generation completed
+2025-09-05 16:33:11,747 - scheduler - INFO - Validating timetable against constraints
+2025-09-05 16:33:11,747 - scheduler - INFO - Timetable validation completed: True
+2025-09-05 19:03:24,139 - scheduler - INFO - Initialized timetable with 5 days and 8 time slots per day
+2025-09-05 19:03:24,139 - scheduler - INFO - Scheduler initialized with data
+2025-09-05 19:03:24,140 - scheduler - INFO - Starting timetable generation
+2025-09-05 19:03:24,141 - scheduler - INFO - Initialized timetable with 5 days and 8 time slots per day
+2025-09-05 19:03:24,143 - scheduler - WARNING - Could not assign CS301 to CSE-2023 due to constraints
+2025-09-05 19:03:24,145 - scheduler - WARNING - Could not assign CS301 to ECE-2023 due to constraints
+2025-09-05 19:03:24,145 - scheduler - WARNING - Could not assign CS301 to ME-2023 due to constraints
+2025-09-05 19:03:24,146 - scheduler - WARNING - Could not assign CS305 to CSE-2023 due to constraints
+2025-09-05 19:03:24,146 - scheduler - WARNING - Could not assign CS306 to CSE-2023 due to constraints
+2025-09-05 19:03:24,146 - scheduler - WARNING - Could not assign CS306 to ECE-2023 due to constraints
+2025-09-05 19:03:24,147 - scheduler - WARNING - Could not assign CS306 to ME-2023 due to constraints
+2025-09-05 19:03:24,148 - scheduler - WARNING - Could not assign EC301 to CSE-2023 due to constraints
+2025-09-05 19:03:24,148 - scheduler - WARNING - Could not assign EC301 to ECE-2023 due to constraints
+2025-09-05 19:03:24,149 - scheduler - WARNING - Could not assign EC301 to ME-2023 due to constraints
+2025-09-05 19:03:24,149 - scheduler - WARNING - Could not assign EC304 to ECE-2023 due to constraints
+2025-09-05 19:03:24,150 - scheduler - WARNING - Could not assign MA301 to CSE-2023 due to constraints
+2025-09-05 19:03:24,151 - scheduler - WARNING - Could not assign MA301 to ECE-2023 due to constraints
+2025-09-05 19:03:24,151 - scheduler - WARNING - Could not assign MA301 to ME-2023 due to constraints
+2025-09-05 19:03:24,151 - scheduler - WARNING - Course ME301 has no assigned faculty, skipping
+2025-09-05 19:03:24,152 - scheduler - WARNING - Course ME304 has no assigned faculty, skipping
+2025-09-05 19:03:24,152 - scheduler - INFO - Timetable generation completed
+2025-09-05 19:03:24,153 - scheduler - INFO - Validating timetable against constraints
+2025-09-05 19:03:24,153 - scheduler - INFO - Timetable validation completed: True
+2025-09-06 02:13:29,642 - scheduler - INFO - Initialized timetable with 5 days and 8 time slots per day
+2025-09-06 02:13:29,643 - scheduler - INFO - Scheduler initialized with data
+2025-09-06 02:13:29,643 - scheduler - INFO - Starting timetable generation
+2025-09-06 02:13:29,644 - scheduler - INFO - Initialized timetable with 5 days and 8 time slots per day
+2025-09-06 02:13:29,645 - scheduler - WARNING - Could not assign CS301 to CSE-2023 due to constraints
+2025-09-06 02:13:29,645 - scheduler - WARNING - Could not assign CS301 to ME-2023 due to constraints
+2025-09-06 02:13:29,646 - scheduler - WARNING - Could not assign CS301 to ECE-2023 due to constraints
+2025-09-06 02:13:29,646 - scheduler - WARNING - Could not assign CS305 to CSE-2023 due to constraints
+2025-09-06 02:13:29,647 - scheduler - WARNING - Could not assign CS306 to CSE-2023 due to constraints
+2025-09-06 02:13:29,647 - scheduler - WARNING - Could not assign CS306 to ME-2023 due to constraints
+2025-09-06 02:13:29,647 - scheduler - WARNING - Could not assign CS306 to ECE-2023 due to constraints
+2025-09-06 02:13:29,648 - scheduler - WARNING - Could not assign EC301 to CSE-2023 due to constraints
+2025-09-06 02:13:29,648 - scheduler - WARNING - Could not assign EC301 to ME-2023 due to constraints
+2025-09-06 02:13:29,649 - scheduler - WARNING - Could not assign EC301 to ECE-2023 due to constraints
+2025-09-06 02:13:29,649 - scheduler - WARNING - Could not assign EC304 to ECE-2023 due to constraints
+2025-09-06 02:13:29,650 - scheduler - WARNING - Could not assign MA301 to CSE-2023 due to constraints
+2025-09-06 02:13:29,651 - scheduler - WARNING - Could not assign MA301 to ME-2023 due to constraints
+2025-09-06 02:13:29,651 - scheduler - WARNING - Could not assign MA301 to ECE-2023 due to constraints
+2025-09-06 02:13:29,652 - scheduler - WARNING - Course ME301 has no assigned faculty, skipping
+2025-09-06 02:13:29,653 - scheduler - WARNING - Course ME304 has no assigned faculty, skipping
+2025-09-06 02:13:29,653 - scheduler - INFO - Timetable generation completed
+2025-09-06 02:13:29,654 - scheduler - INFO - Validating timetable against constraints
+2025-09-06 02:13:29,654 - scheduler - INFO - Timetable validation completed: True

@@ -1,0 +1,44 @@
+{
+  "credit_limits": {
+    "min_credits_per_semester": 16,
+    "max_credits_per_semester": 24,
+    "min_core_credits": 12,
+    "max_elective_credits": 12
+  },
+  "workload": {
+    "max_courses_per_day": 4,
+    "max_consecutive_hours": 3,
+    "min_break_duration": 1,
+    "max_lab_hours_per_day": 4
+  },
+  "faculty_constraints": {
+    "max_courses_per_faculty": 3,
+    "min_gap_between_classes": 1,
+    "max_teaching_hours_per_day": 6
+  },
+  "room_constraints": {
+    "required_facilities": {
+      "CS301": ["computers", "projector"],
+      "CS305": ["computers", "projector"],
+      "CS306": ["computers", "projector"],
+      "EC301": ["electronics_equipment", "projector"],
+      "EC304": ["vlsi_tools", "projector"],
+      "MA301": ["whiteboard", "projector"],
+      "ME301": ["whiteboard", "projector"],
+      "ME304": ["whiteboard", "projector"]
+    },
+    "min_capacity_percentage": 80
+  },
+  "time_constraints": {
+    "working_days": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+    "working_hours": {
+      "start": "08:00",
+      "end": "17:00"
+    },
+    "lunch_break": {
+      "start": "12:00",
+      "end": "13:00"
+    },
+    "slot_duration_minutes": 60
+  }
+}

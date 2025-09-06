@@ -1,0 +1,90 @@
+2025-09-05 00:28:29,393 - seed_supabase - ERROR - Supabase credentials not found in environment variables
+2025-09-05 00:29:12,686 - seed_supabase - ERROR - Supabase credentials not found in environment variables
+2025-09-05 01:32:04,003 - seed_supabase - ERROR - Supabase credentials not found in environment variables
+2025-09-05 01:32:47,908 - seed_supabase - INFO - Creating tables in Supabase
+2025-09-05 01:33:04,333 - seed_supabase - INFO - Table 'faculty' needs to be created manually in Supabase dashboard
+2025-09-05 01:33:04,490 - seed_supabase - INFO - Table 'students' needs to be created manually in Supabase dashboard
+2025-09-05 01:33:04,556 - seed_supabase - INFO - Table 'courses' needs to be created manually in Supabase dashboard
+2025-09-05 01:33:04,629 - seed_supabase - INFO - Table 'rooms' needs to be created manually in Supabase dashboard
+2025-09-05 01:33:04,766 - seed_supabase - INFO - Table 'nep_constraints' needs to be created manually in Supabase dashboard
+2025-09-05 01:33:04,767 - seed_supabase - INFO - Seeding data into Supabase tables
+2025-09-05 01:33:04,768 - seed_supabase - INFO - Seeding 3 faculty records
+2025-09-05 01:33:04,843 - seed_supabase - ERROR - Error seeding faculty F001: {'message': "Could not find the table 'public.faculty' in the schema cache", 'code': 'PGRST205', 'hint': "Perhaps you meant the table 'public.Faculty'", 'details': None}
+2025-09-05 01:33:04,914 - seed_supabase - ERROR - Error seeding faculty F002: {'message': "Could not find the table 'public.faculty' in the schema cache", 'code': 'PGRST205', 'hint': "Perhaps you meant the table 'public.Faculty'", 'details': None}
+2025-09-05 01:33:04,977 - seed_supabase - ERROR - Error seeding faculty F003: {'message': "Could not find the table 'public.faculty' in the schema cache", 'code': 'PGRST205', 'hint': "Perhaps you meant the table 'public.Faculty'", 'details': None}
+2025-09-05 01:33:04,978 - seed_supabase - INFO - Seeding 4 student records
+2025-09-05 01:33:05,046 - seed_supabase - ERROR - Error seeding student S001: {'message': "Could not find the table 'public.students' in the schema cache", 'code': 'PGRST205', 'hint': "Perhaps you meant the table 'public.Students'", 'details': None}
+2025-09-05 01:33:05,113 - seed_supabase - ERROR - Error seeding student S002: {'message': "Could not find the table 'public.students' in the schema cache", 'code': 'PGRST205', 'hint': "Perhaps you meant the table 'public.Students'", 'details': None}
+2025-09-05 01:33:05,241 - seed_supabase - ERROR - Error seeding student S003: {'message': "Could not find the table 'public.students' in the schema cache", 'code': 'PGRST205', 'hint': "Perhaps you meant the table 'public.Students'", 'details': None}
+2025-09-05 01:33:05,298 - seed_supabase - ERROR - Error seeding student S004: {'message': "Could not find the table 'public.students' in the schema cache", 'code': 'PGRST205', 'hint': "Perhaps you meant the table 'public.Students'", 'details': None}
+2025-09-05 01:33:05,299 - seed_supabase - INFO - Seeding 8 course records
+2025-09-05 01:33:05,370 - seed_supabase - ERROR - Error seeding course CS301: {'message': "Could not find the table 'public.courses' in the schema cache", 'code': 'PGRST205', 'hint': "Perhaps you meant the table 'public.Courses'", 'details': None}
+2025-09-05 01:33:05,420 - seed_supabase - ERROR - Error seeding course CS305: {'message': "Could not find the table 'public.courses' in the schema cache", 'code': 'PGRST205', 'hint': "Perhaps you meant the table 'public.Courses'", 'details': None}
+2025-09-05 01:33:05,485 - seed_supabase - ERROR - Error seeding course CS306: {'message': "Could not find the table 'public.courses' in the schema cache", 'code': 'PGRST205', 'hint': "Perhaps you meant the table 'public.Courses'", 'details': None}
+2025-09-05 01:33:05,538 - seed_supabase - ERROR - Error seeding course EC301: {'message': "Could not find the table 'public.courses' in the schema cache", 'code': 'PGRST205', 'hint': "Perhaps you meant the table 'public.Courses'", 'details': None}
+2025-09-05 01:33:05,601 - seed_supabase - ERROR - Error seeding course EC304: {'message': "Could not find the table 'public.courses' in the schema cache", 'code': 'PGRST205', 'hint': "Perhaps you meant the table 'public.Courses'", 'details': None}
+2025-09-05 01:33:05,653 - seed_supabase - ERROR - Error seeding course MA301: {'message': "Could not find the table 'public.courses' in the schema cache", 'code': 'PGRST205', 'hint': "Perhaps you meant the table 'public.Courses'", 'details': None}
+2025-09-05 01:33:05,725 - seed_supabase - ERROR - Error seeding course ME301: {'message': "Could not find the table 'public.courses' in the schema cache", 'code': 'PGRST205', 'hint': "Perhaps you meant the table 'public.Courses'", 'details': None}
+2025-09-05 01:33:05,776 - seed_supabase - ERROR - Error seeding course ME304: {'message': "Could not find the table 'public.courses' in the schema cache", 'code': 'PGRST205', 'hint': "Perhaps you meant the table 'public.Courses'", 'details': None}
+2025-09-05 01:33:05,777 - seed_supabase - INFO - Seeding 8 room records
+2025-09-05 01:33:05,832 - seed_supabase - ERROR - Error seeding room CS-101: {'message': "Could not find the table 'public.rooms' in the schema cache", 'code': 'PGRST205', 'hint': "Perhaps you meant the table 'public.Rooms'", 'details': None}
+2025-09-05 01:33:05,883 - seed_supabase - ERROR - Error seeding room CS-102: {'message': "Could not find the table 'public.rooms' in the schema cache", 'code': 'PGRST205', 'hint': "Perhaps you meant the table 'public.Rooms'", 'details': None}
+2025-09-05 01:33:05,931 - seed_supabase - ERROR - Error seeding room EC-201: {'message': "Could not find the table 'public.rooms' in the schema cache", 'code': 'PGRST205', 'hint': "Perhaps you meant the table 'public.Rooms'", 'details': None}
+2025-09-05 01:33:05,980 - seed_supabase - ERROR - Error seeding room EC-202: {'message': "Could not find the table 'public.rooms' in the schema cache", 'code': 'PGRST205', 'hint': "Perhaps you meant the table 'public.Rooms'", 'details': None}
+2025-09-05 01:33:06,033 - seed_supabase - ERROR - Error seeding room MA-301: {'message': "Could not find the table 'public.rooms' in the schema cache", 'code': 'PGRST205', 'hint': "Perhaps you meant the table 'public.Rooms'", 'details': None}
+2025-09-05 01:33:06,086 - seed_supabase - ERROR - Error seeding room MA-302: {'message': "Could not find the table 'public.rooms' in the schema cache", 'code': 'PGRST205', 'hint': "Perhaps you meant the table 'public.Rooms'", 'details': None}
+2025-09-05 01:33:06,136 - seed_supabase - ERROR - Error seeding room LH-101: {'message': "Could not find the table 'public.rooms' in the schema cache", 'code': 'PGRST205', 'hint': "Perhaps you meant the table 'public.Rooms'", 'details': None}
+2025-09-05 01:33:06,184 - seed_supabase - ERROR - Error seeding room LH-102: {'message': "Could not find the table 'public.rooms' in the schema cache", 'code': 'PGRST205', 'hint': "Perhaps you meant the table 'public.Rooms'", 'details': None}
+2025-09-05 01:33:06,185 - seed_supabase - INFO - Seeding NEP constraints
+2025-09-05 01:33:06,236 - seed_supabase - ERROR - Error seeding NEP constraints: {'message': "Could not find the table 'public.nep_constraints' in the schema cache", 'code': 'PGRST205', 'hint': "Perhaps you meant the table 'public.NEP_Constraints'", 'details': None}
+2025-09-05 01:38:09,444 - seed_supabase - INFO - Creating tables in Supabase
+2025-09-05 01:38:10,448 - seed_supabase - INFO - Table 'faculty' already exists
+2025-09-05 01:38:10,555 - seed_supabase - INFO - Table 'students' already exists
+2025-09-05 01:38:10,607 - seed_supabase - INFO - Table 'courses' already exists
+2025-09-05 01:38:10,658 - seed_supabase - INFO - Table 'rooms' already exists
+2025-09-05 01:38:10,852 - seed_supabase - INFO - Table 'nep_constraints' already exists
+2025-09-05 01:38:10,852 - seed_supabase - INFO - Seeding data into Supabase tables
+2025-09-05 01:38:10,853 - seed_supabase - INFO - Seeding 3 faculty records
+2025-09-05 01:38:11,266 - seed_supabase - INFO - Seeding 4 student records
+2025-09-05 01:38:11,631 - seed_supabase - INFO - Seeding 8 course records
+2025-09-05 01:38:12,151 - seed_supabase - INFO - Seeding 8 room records
+2025-09-05 01:38:12,589 - seed_supabase - INFO - Seeding NEP constraints
+2025-09-05 01:38:12,641 - seed_supabase - ERROR - Error seeding NEP constraints: {'message': 'DELETE requires a WHERE clause', 'code': '21000', 'hint': None, 'details': None}
+2025-09-05 01:55:34,143 - seed_supabase - INFO - Creating tables in Supabase
+2025-09-05 01:55:35,658 - seed_supabase - INFO - Table 'faculty' already exists
+2025-09-05 01:55:35,775 - seed_supabase - INFO - Table 'students' already exists
+2025-09-05 01:55:35,881 - seed_supabase - INFO - Table 'courses' already exists
+2025-09-05 01:55:35,934 - seed_supabase - INFO - Table 'rooms' already exists
+2025-09-05 01:55:35,984 - seed_supabase - INFO - Table 'nep_constraints' already exists
+2025-09-05 01:55:35,985 - seed_supabase - INFO - Seeding data into Supabase tables
+2025-09-05 01:55:35,985 - seed_supabase - INFO - Seeding 3 faculty records
+2025-09-05 01:55:36,210 - seed_supabase - INFO - Seeding 4 student records
+2025-09-05 01:55:36,433 - seed_supabase - INFO - Seeding 8 course records
+2025-09-05 01:55:37,383 - seed_supabase - INFO - Seeding 8 room records
+2025-09-05 01:55:38,098 - seed_supabase - INFO - Seeding NEP constraints
+2025-09-05 01:55:38,171 - seed_supabase - ERROR - Error seeding NEP constraints: {'message': 'Could not find the function public.sql(q) in the schema cache', 'code': 'PGRST202', 'hint': None, 'details': 'Searched for the function public.sql with parameter q or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.'}
+2025-09-05 01:59:10,517 - seed_supabase - INFO - Creating tables in Supabase
+2025-09-05 01:59:11,606 - seed_supabase - INFO - Table 'faculty' already exists
+2025-09-05 01:59:11,715 - seed_supabase - INFO - Table 'students' already exists
+2025-09-05 01:59:11,807 - seed_supabase - INFO - Table 'courses' already exists
+2025-09-05 01:59:11,909 - seed_supabase - INFO - Table 'rooms' already exists
+2025-09-05 01:59:12,115 - seed_supabase - INFO - Table 'nep_constraints' already exists
+2025-09-05 01:59:12,116 - seed_supabase - INFO - Seeding data into Supabase tables
+2025-09-05 01:59:12,117 - seed_supabase - INFO - Seeding 3 faculty records
+2025-09-05 01:59:12,525 - seed_supabase - INFO - Seeding 4 student records
+2025-09-05 01:59:12,796 - seed_supabase - INFO - Seeding 8 course records
+2025-09-05 01:59:13,634 - seed_supabase - INFO - Seeding 8 room records
+2025-09-05 01:59:14,212 - seed_supabase - INFO - Seeding NEP constraints
+2025-09-05 01:59:14,274 - seed_supabase - ERROR - Error seeding NEP constraints: {'message': 'Could not find the function public.sql(q) in the schema cache', 'code': 'PGRST202', 'hint': None, 'details': 'Searched for the function public.sql with parameter q or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.'}
+2025-09-05 02:00:48,379 - seed_supabase - INFO - Creating tables in Supabase
+2025-09-05 02:00:49,193 - seed_supabase - INFO - Table 'faculty' already exists
+2025-09-05 02:00:49,351 - seed_supabase - INFO - Table 'students' already exists
+2025-09-05 02:00:49,499 - seed_supabase - INFO - Table 'courses' already exists
+2025-09-05 02:00:49,557 - seed_supabase - INFO - Table 'rooms' already exists
+2025-09-05 02:00:49,703 - seed_supabase - INFO - Table 'nep_constraints' already exists
+2025-09-05 02:00:49,704 - seed_supabase - INFO - Seeding data into Supabase tables
+2025-09-05 02:00:49,704 - seed_supabase - INFO - Seeding 3 faculty records
+2025-09-05 02:00:50,023 - seed_supabase - INFO - Seeding 4 student records
+2025-09-05 02:00:50,395 - seed_supabase - INFO - Seeding 8 course records
+2025-09-05 02:00:50,881 - seed_supabase - INFO - Seeding 8 room records
+2025-09-05 02:00:51,360 - seed_supabase - INFO - Seeding NEP constraints

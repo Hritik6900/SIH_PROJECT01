@@ -1,0 +1,82 @@
+[
+  {
+    "code": "CS301",
+    "name": "Data Structures and Algorithms",
+    "credits": 4,
+    "type": "core",
+    "department": "Computer Science",
+    "hours_per_week": 4,
+    "prerequisites": ["CS101", "CS201"],
+    "faculty_ids": ["F001"]
+  },
+  {
+    "code": "CS305",
+    "name": "Machine Learning",
+    "credits": 3,
+    "type": "elective",
+    "department": "Computer Science",
+    "hours_per_week": 3,
+    "prerequisites": ["CS201", "MA202"],
+    "faculty_ids": ["F001"]
+  },
+  {
+    "code": "CS306",
+    "name": "Database Systems",
+    "credits": 4,
+    "type": "core",
+    "department": "Computer Science",
+    "hours_per_week": 4,
+    "prerequisites": ["CS201"],
+    "faculty_ids": ["F001"]
+  },
+  {
+    "code": "EC301",
+    "name": "Digital Signal Processing",
+    "credits": 4,
+    "type": "core",
+    "department": "Electronics",
+    "hours_per_week": 4,
+    "prerequisites": ["EC201", "MA201"],
+    "faculty_ids": ["F002"]
+  },
+  {
+    "code": "EC304",
+    "name": "VLSI Design",
+    "credits": 3,
+    "type": "elective",
+    "department": "Electronics",
+    "hours_per_week": 3,
+    "prerequisites": ["EC202"],
+    "faculty_ids": ["F002"]
+  },
+  {
+    "code": "MA301",
+    "name": "Discrete Mathematics",
+    "credits": 4,
+    "type": "core",
+    "department": "Mathematics",
+    "hours_per_week": 4,
+    "prerequisites": ["MA101"],
+    "faculty_ids": ["F003"]
+  },
+  {
+    "code": "ME301",
+    "name": "Thermodynamics",
+    "credits": 4,
+    "type": "core",
+    "department": "Mechanical Engineering",
+    "hours_per_week": 4,
+    "prerequisites": ["ME101", "PH101"],
+    "faculty_ids": []
+  },
+  {
+    "code": "ME304",
+    "name": "Fluid Mechanics",
+    "credits": 3,
+    "type": "elective",
+    "department": "Mechanical Engineering",
+    "hours_per_week": 3,
+    "prerequisites": ["ME201", "MA201"],
+    "faculty_ids": []
+  }
+]

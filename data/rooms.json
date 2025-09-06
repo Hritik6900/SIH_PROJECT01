@@ -1,0 +1,74 @@
+[
+  {
+    "id": "CS-101",
+    "name": "Computer Lab 1",
+    "capacity": 60,
+    "type": "lab",
+    "building": "CSE Block",
+    "floor": 1,
+    "facilities": ["computers", "projector", "whiteboard", "air_conditioning"]
+  },
+  {
+    "id": "CS-102",
+    "name": "Computer Lab 2",
+    "capacity": 40,
+    "type": "lab",
+    "building": "CSE Block",
+    "floor": 1,
+    "facilities": ["computers", "projector", "whiteboard", "air_conditioning"]
+  },
+  {
+    "id": "EC-201",
+    "name": "Electronics Lab",
+    "capacity": 50,
+    "type": "lab",
+    "building": "ECE Block",
+    "floor": 2,
+    "facilities": ["electronics_equipment", "oscilloscopes", "projector", "whiteboard"]
+  },
+  {
+    "id": "EC-202",
+    "name": "VLSI Lab",
+    "capacity": 30,
+    "type": "lab",
+    "building": "ECE Block",
+    "floor": 2,
+    "facilities": ["computers", "vlsi_tools", "projector", "whiteboard"]
+  },
+  {
+    "id": "MA-301",
+    "name": "Mathematics Classroom 1",
+    "capacity": 80,
+    "type": "classroom",
+    "building": "Science Block",
+    "floor": 3,
+    "facilities": ["projector", "whiteboard", "air_conditioning"]
+  },
+  {
+    "id": "MA-302",
+    "name": "Mathematics Classroom 2",
+    "capacity": 60,
+    "type": "classroom",
+    "building": "Science Block",
+    "floor": 3,
+    "facilities": ["projector", "whiteboard", "air_conditioning"]
+  },
+  {
+    "id": "LH-101",
+    "name": "Lecture Hall 1",
+    "capacity": 120,
+    "type": "lecture_hall",
+    "building": "Central Block",
+    "floor": 1,
+    "facilities": ["projector", "sound_system", "whiteboard", "air_conditioning"]
+  },
+  {
+    "id": "LH-102",
+    "name": "Lecture Hall 2",
+    "capacity": 150,
+    "type": "lecture_hall",
+    "building": "Central Block",
+    "floor": 1,
+    "facilities": ["projector", "sound_system", "whiteboard", "air_conditioning"]
+  }
+]
